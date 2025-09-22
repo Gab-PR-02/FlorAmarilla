@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Flor para ti 💛</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #fffde7;
+      flex-direction: column;
+      font-family: Arial, sans-serif;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .flor {
+      position: relative;
+      width: 140px;
+      height: 140px;
+      animation: girar 10s linear infinite;
+      z-index: 2;
+    }
+
+    /* Animación de rotación */
+    @keyframes girar {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    /* Pétalos */
+    .petalo {
+      position: absolute;
+      width: 90px;
+      height: 90px;
+      background: gold;
+      border-radius: 50%;
+      top: 25px;
+      left: 25px;
+    }
+
+    .petalo:nth-child(1) { transform: rotate(0deg) translate(60px); }
+    .petalo:nth-child(2) { transform: rotate(72deg) translate(60px); }
+    .petalo:nth-child(3) { transform: rotate(144deg) translate(60px); }
+    .petalo:nth-child(4) { transform: rotate(216deg) translate(60px); }
+    .petalo:nth-child(5) { transform: rotate(288deg) translate(60px); }
+
+    /* Centro */
+    .centro {
+      position: absolute;
+      width: 80px;
+      height: 80px;
+      background: orange;
+      border-radius: 50%;
+      top: 30px;
+      left: 30px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    }
+
+    /* Tallo */
+    .tallo {
+      width: 15px;
+      height: 150px;
+      background: green;
+      margin-top: -10px;
+      border-radius: 10px;
+      z-index: 1;
+    }
+
+    /* Corazones */
+    .corazon {
+      position: absolute;
+      color: red;
+      font-size: 30px;
+      animation: flotar 5s linear infinite;
+      opacity: 0.8;
+      z-index: 3; /* ahora encima de la flor */
+    }
+
+    @keyframes flotar {
+      0% { transform: translateY(0) scale(1); opacity: 1; }
+      50% { transform: translateY(-100px) scale(1.2); opacity: 0.8; }
+      100% { transform: translateY(-200px) scale(1); opacity: 0; }
+    }
+
+    /* Mensaje */
+    .mensaje {
+      margin-top: 20px;
+      font-size: 22px;
+      font-weight: bold;
+      color: #444;
+      z-index: 2;
+    }
+  </style>
+</head>
+<body>
+  <div class="flor">
+    <div class="petalo"></div>
+    <div class="petalo"></div>
+    <div class="petalo"></div>
+    <div class="petalo"></div>
+    <div class="petalo"></div>
+    <div class="centro"></div>
+  </div>
+
+  <div class="tallo"></div>
+
+  <!-- Corazones flotando -->
+  <div class="corazon" style="left: 40%; animation-delay: 0s;">❤️</div>
+  <div class="corazon" style="left: 60%; animation-delay: 1s;">❤️</div>
+  <div class="corazon" style="left: 50%; animation-delay: 2s;">❤️</div>
+  <div class="corazon" style="left: 45%; animation-delay: 3s;">❤️</div>
+  <div class="corazon" style="left: 55%; animation-delay: 4s;">❤️</div>
+
+  <div class="mensaje">Para ti, querida amiga 🌼💛</div>
+</body>
+</html>
